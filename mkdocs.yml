@@ -1,0 +1,13 @@
+
+site_name: express-demo
+site_description: An Express TypeScript microservice created from the Backstage template
+
+nav:
+  - Home: index.md
+  - Architecture: architecture.md
+  - API: api.md
+  - CI/CD: ci-cd.md
+
+plugins:
+  - techdocs-core
+
